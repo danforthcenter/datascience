@@ -321,6 +321,7 @@ When finished, close the session and then click **Delete Session** to shut down 
 | cutadapt     | 5.0                | 5.2          |
 | deeptools    | 3.5.5              | NA           |
 | drep         | 3.7.1              | 3.7.1        |
+| earlGrey     | NA                 | 7.3.1        |
 | emapper.py   | 2.1.13             | 2.1.13       |
 | epic2        | 0.0.52             | NA           |
 | eukcc        | NA                 | 2.1.2        |
@@ -361,13 +362,14 @@ When finished, close the session and then click **Delete Session** to shut down 
 | samtools     | 1.19.2             | 1.24         |
 | setup_conda  | 1                  | 1            |
 | singularity  | 4.1.1              | NA           |
-| snpEff       | 5.2a               | NA           |
-| SnpSift      | 5.2                | NA           |
+| snpEff       | 5.2a               | 5.4c         |
+| SnpSift      | 5.2                | 5.4c         |
 | spades       | 4.1.0              | NA           |
 | sra-tools    | 3.0.10             | NA           |
 | STAR         | 2.7.11b            | NA           |
 | stringtie    | 2.2.1              | NA           |
 | tabix        | 1.19.1             | 1.24         |
+| TEtrimmer    | NA                 | 1.7.2        |
 | tmux         | 3.4                | NA           |
 | trimmomatic  | 0.39               | 0.40         |
 | trim_galore  | 0.6.10             | 2.3.0        |
