@@ -352,7 +352,7 @@ When finished, close the session and then click **Delete Session** to shut down 
 | mummer       | 4.0.0rc1           | NA           |
 | muscle       | 5.1.0              | NA           |
 | NanoPlot     | 1.47.1             | 1.47.1       |
-| ncbi-blast   | 2.15.0+            | NA           |
+| ncbi-blast   | 2.15.0+            | 2.17.0+      |
 | nextflow     | 26.04.6            | 26.04.6      |
 | picard       | 3.1.1              | 3.4.0        |
 | plink        | 1.07               | NA           |
