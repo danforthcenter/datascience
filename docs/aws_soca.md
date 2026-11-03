@@ -365,7 +365,7 @@ When finished, close the session and then click **Delete Session** to shut down 
 | snpEff       | 5.2a               | 5.4c         |
 | SnpSift      | 5.2                | 5.4c         |
 | spades       | 4.1.0              | NA           |
-| sra-tools    | 3.0.10             | NA           |
+| sra-tools    | 3.0.10             | 3.4.1        |
 | STAR         | 2.7.11b            | NA           |
 | stringtie    | 2.2.1              | NA           |
 | tabix        | 1.19.1             | 1.24         |
