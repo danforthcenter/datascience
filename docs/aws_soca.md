@@ -338,7 +338,7 @@ When finished, close the session and then click **Delete Session** to shut down 
 | htslib       | 1.19.1             | 1.24         |
 | idr          | 2.0.4.2            | NA           |
 | interproscan | 5.69-101.0         | NA           |
-| jellyfish    | 2.3.1              | NA           |
+| jellyfish    | 2.3.1              | 2.3.1        |
 | job-template | 1                  | NA           |
 | kallisto     | 0.46.1             | NA           |
 | macs3        | 3.0.3              | NA           |
